@@ -2,8 +2,6 @@
 
 **English** | [简体中文](README.zh.md)
 
-First published on YYYY-MM-DD
-
 Describe the problem and show the input that exposes it.
 
 ## Worked example

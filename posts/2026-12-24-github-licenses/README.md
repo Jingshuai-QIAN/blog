@@ -2,8 +2,6 @@
 
 **English** | [简体中文](README.zh.md)
 
-First published on 2026-12-24
-
 You add PDF export to a Python project on GitHub that turns CSV files into reports. A paying customer wants to change the layout. Do you have to give them the source for your new feature?
 
 **What did they download, the installer or just a PDF?** All eight licenses here allow commercial use, including selling copies. Even giving one customer a free copy of the program counts as distribution.
