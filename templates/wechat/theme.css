@@ -6,7 +6,8 @@ h2 {font-size:21px; color:#492e22; margin:42px 0 18px}
 .latin {font-family:Cambria,"Times New Roman",serif; font-size:110%;font-weight:700}
 strong {color:#603820}
 sup {color:#874721; font-size:11px;line-height:1.46;vertical-align:super}
-.ref {font-size:14px;line-height:1.46;margin:3px 0;color:#38322e;text-decoration:none}
+.ref {font-size:14px;line-height:1.46;margin:12px 0 2px;color:#38322e;font-weight:400}
+.ref-url {font-size:14px;line-height:1.46;margin:0 0 12px;color:#874721;letter-spacing:0;overflow-wrap:anywhere;word-break:break-all}
 table {width:100%;border-collapse:collapse;table-layout:fixed;border-top:2px solid #492e22;border-bottom:2px solid #492e22}
 th,td {font-size:14px;line-height:1.65;padding:9px 4px;letter-spacing:0;text-align:left;vertical-align:top;border-bottom:1px solid #d9cbb9;overflow-wrap:anywhere}
 th {color:#492e22;border-bottom:1px solid #874721;background-color:#f6f0e7;font-weight:700}
