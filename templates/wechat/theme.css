@@ -20,7 +20,8 @@ blockquote {border-left:2px solid #874721}
 img {max-width:100%;width:100%;height:auto;display:block}
 .caption {font-size:14px;color:#874721;text-align:center}
 code {font-family:Consolas,monospace;font-size:14px;background-color:#f6f0e7;letter-spacing:0}
-pre,pre code {white-space:pre-wrap;word-break:break-all;overflow-wrap:anywhere;line-height:1.6;tab-size:4}
+pre {box-sizing:border-box;max-width:100%;overflow-x:auto}
+pre,pre code {white-space:pre;word-break:normal;overflow-wrap:normal;line-height:1.6;tab-size:4}
 .hljs-keyword,.hljs-built_in,.hljs-literal {color:#874721;font-weight:700}
 .hljs-string,.hljs-number {color:#246350}
 .hljs-comment {color:#706254}
