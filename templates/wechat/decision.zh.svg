@@ -1,0 +1,37 @@
+<svg width="720" height="1056" xmlns="http://www.w3.org/2000/svg" font-family="Microsoft YaHei, PingFang SC, sans-serif" text-anchor="middle" font-weight="400"><rect width="720" height="1056" fill="#fffdf8"/><text font-size="42" font-weight="700" font-family="Cambria,Noto Serif SC,SimSun,serif" x="360" y="64">什么时候值得测试 Agent？</text><g transform="translate(0 108)">
+ <rect x="12" width="338" height="130" rx="10" fill="#fffdf8" stroke="#b89d83" stroke-width="1.8"/>
+ <rect x="451" width="257" height="130" rx="10" fill="#f6f0e7"/>
+ <circle cx="53" cy="65" r="21" fill="#f6ecdc"/><text x="53" y="74.36" fill="#874721" font-size="26">1</text>
+ <g class="question" text-anchor="start"><text x="96" y="55.2" fill="#38322e" font-size="28">现有损失</text><text x="96" y="94.96" fill="#38322e" font-size="28">值得投入吗？</text></g>
+ <g class="result" text-anchor="start"><text x="481" y="75.08" fill="#38322e" font-size="28">停止投入</text></g>
+ <path d="M350 65h87m-11 -9 12 9-12 9" fill="none" stroke="#9b7353" stroke-width="2.6"/>
+ <text x="396" y="48.36" fill="#874721" font-size="26">否</text>
+ <path d="M181 130v69m-9 -12 9 13 9 -13" fill="none" stroke="#874721" stroke-width="2.6"/>
+ <text x="216" y="178.36" fill="#874721" font-size="26">是</text></g><g transform="translate(0 319)">
+ <rect x="12" width="338" height="130" rx="10" fill="#fffdf8" stroke="#b89d83" stroke-width="1.8"/>
+ <rect x="451" width="257" height="130" rx="10" fill="#f6f0e7"/>
+ <circle cx="53" cy="65" r="21" fill="#f6ecdc"/><text x="53" y="74.36" fill="#874721" font-size="26">2</text>
+ <g class="question" text-anchor="start"><text x="96" y="55.2" fill="#38322e" font-size="28">反馈会改变</text><text x="96" y="94.96" fill="#38322e" font-size="28">下一步吗？</text></g>
+ <g class="result" text-anchor="start"><text x="481" y="55.2" fill="#38322e" font-size="28">先用程序或</text><text x="481" y="94.96" fill="#38322e" font-size="28">一次模型调用</text></g>
+ <path d="M350 65h87m-11 -9 12 9-12 9" fill="none" stroke="#9b7353" stroke-width="2.6"/>
+ <text x="396" y="48.36" fill="#874721" font-size="26">否</text>
+ <path d="M181 130v69m-9 -12 9 13 9 -13" fill="none" stroke="#874721" stroke-width="2.6"/>
+ <text x="216" y="178.36" fill="#874721" font-size="26">是</text></g><g transform="translate(0 530)">
+ <rect x="12" width="338" height="130" rx="10" fill="#fffdf8" stroke="#b89d83" stroke-width="1.8"/>
+ <rect x="451" width="257" height="130" rx="10" fill="#f6f0e7"/>
+ <circle cx="53" cy="65" r="21" fill="#f6ecdc"/><text x="53" y="74.36" fill="#874721" font-size="26">3</text>
+ <g class="question" text-anchor="start"><text x="96" y="55.2" fill="#38322e" font-size="28">规则或算法能否</text><text x="96" y="94.96" fill="#38322e" font-size="28">低成本处理？</text></g>
+ <g class="result" text-anchor="start"><text x="481" y="55.2" fill="#38322e" font-size="28">用算法或</text><text x="481" y="94.96" fill="#38322e" font-size="28">固定工作流</text></g>
+ <path d="M350 65h87m-11 -9 12 9-12 9" fill="none" stroke="#9b7353" stroke-width="2.6"/>
+ <text x="396" y="48.36" fill="#874721" font-size="26">是</text>
+ <path d="M181 130v69m-9 -12 9 13 9 -13" fill="none" stroke="#874721" stroke-width="2.6"/>
+ <text x="216" y="178.36" fill="#874721" font-size="26">否</text></g><g transform="translate(0 741)">
+ <rect x="12" width="338" height="130" rx="10" fill="#fffdf8" stroke="#b89d83" stroke-width="1.8"/>
+ <rect x="451" width="257" height="130" rx="10" fill="#f6f0e7"/>
+ <circle cx="53" cy="65" r="21" fill="#f6ecdc"/><text x="53" y="74.36" fill="#874721" font-size="26">4</text>
+ <g class="question" text-anchor="start"><text x="96" y="55.2" fill="#38322e" font-size="28">能验收结果</text><text x="96" y="94.96" fill="#38322e" font-size="28">并控制风险吗？</text></g>
+ <g class="result" text-anchor="start"><text x="481" y="55.2" fill="#38322e" font-size="28">缩小权限</text><text x="481" y="94.96" fill="#38322e" font-size="28">或暂停</text></g>
+ <path d="M350 65h87m-11 -9 12 9-12 9" fill="none" stroke="#9b7353" stroke-width="2.6"/>
+ <text x="396" y="48.36" fill="#874721" font-size="26">否</text>
+ <path d="M181 130v69m-9 -12 9 13 9 -13" fill="none" stroke="#874721" stroke-width="2.6"/>
+ <text x="216" y="178.36" fill="#874721" font-size="26">是</text></g><rect x="12" y="952" width="696" height="90" fill="#f3e5d3" rx="10"/><g font-weight="700"><text x="360" y="1007.44" fill="#603820" font-size="29">用真实样本做对照实验</text></g></svg>

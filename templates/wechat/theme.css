@@ -1,0 +1,27 @@
+.paper { background-color:#fffdf8; color:#38322e; padding:0 5px; font:15px/1.92 "Microsoft YaHei","PingFang SC",sans-serif; font-size:15px; line-height:1.92; letter-spacing:.5px; overflow-wrap:anywhere }
+p,ul,ol,pre,table,blockquote {margin:0 0 20px}
+ul,ol {padding-left:1.6em}
+h2,h3,h4,h5,h6 {font-family:"Noto Serif SC","Noto Serif CJK SC","Songti SC",SimSun,serif; font-weight:700; font-synthesis:none; color:#874721; line-height:1.48; margin:26px 0 12px; font-size:18px}
+h2 {font-size:21px; color:#492e22; margin:42px 0 18px}
+.latin {font-family:Cambria,"Times New Roman",serif; font-size:110%;font-weight:700}
+strong {color:#603820}
+sup {color:#874721; font-size:11px;line-height:1.46;vertical-align:super}
+.ref {font-size:14px;line-height:1.46;margin:3px 0;color:#38322e;text-decoration:none}
+table {width:100%;border-collapse:collapse;table-layout:fixed;border-top:2px solid #492e22;border-bottom:2px solid #492e22}
+th,td {font-size:14px;line-height:1.65;padding:9px 4px;letter-spacing:0;text-align:left;vertical-align:top;border-bottom:1px solid #d9cbb9;overflow-wrap:anywhere}
+th {color:#492e22;border-bottom:1px solid #874721;background-color:#f6f0e7;font-weight:700}
+tr.last td {border-bottom:2px solid #492e22}
+table,th,td {border-left:none;border-right:none}
+.numeric td,.numeric th {text-align:center;padding:8px 2px}
+.focus {color:#874721;font-weight:700}
+.group,blockquote,pre {background-color:#f6f0e7;padding:12px;margin:0 0 20px}
+.group p {font-size:14px;line-height:1.65;margin:4px 0}
+blockquote {border-left:2px solid #874721}
+img {max-width:100%;width:100%;height:auto;display:block}
+.caption {font-size:14px;color:#874721;text-align:center}
+code {font-family:Consolas,monospace;font-size:14px;background-color:#f6f0e7;letter-spacing:0}
+pre,pre code {white-space:pre-wrap;word-break:break-all;overflow-wrap:anywhere;line-height:1.6;tab-size:4}
+.hljs-keyword,.hljs-built_in,.hljs-literal {color:#874721;font-weight:700}
+.hljs-string,.hljs-number {color:#246350}
+.hljs-comment {color:#706254}
+.hljs-title,.hljs-type {color:#663c80}
