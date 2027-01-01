@@ -4,3 +4,6 @@ xhs_post/
 
 # Keep temporary work files local.
 tmp/
+
+# Keep local Playwright CLI browser session data out of Git.
+.playwright-cli/
