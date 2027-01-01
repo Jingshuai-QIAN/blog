@@ -1,3 +1,6 @@
 # Keep social post drafts and their assets local across all topics.
 linkedin_post/
 xhs_post/
+
+# Keep temporary work files local.
+tmp/
